@@ -14,13 +14,13 @@ x install obs-studio
 
 ## Code insight
 
-Total: **522,599** lines of code across **4039** files in the top 5 languages.
+Total: **522,653** lines of code across **4039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 171,004 | 27,740 | 36,251 | 654 |
+| C | 171,016 | 27,740 | 36,250 | 654 |
 | Ini | 130,511 | 151 | 245 | 2388 |
-| Cpp | 98,757 | 6,044 | 22,958 | 343 |
+| Cpp | 98,797 | 6,045 | 22,965 | 343 |
 | CHeader | 48,762 | 13,351 | 9,493 | 400 |
 | CppHeader | 12,261 | 2,198 | 3,868 | 254 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `33.0.3` (2026-11-22)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 80,175 · **Forks**: 11,392 · **Open issues**: 5,378 · **Contributors**: 670
+- **Stars**: 80,195 · **Forks**: 11,402 · **Open issues**: 5,378 · **Contributors**: 672
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 5708 · **Open PRs**: 359 · **Closed issues**: 4517 · **Open issues**: 861 · **Commits**: 15868
+- **Releases**: 257 · **Merged PRs**: 5715 · **Open PRs**: 353 · **Closed issues**: 4520 · **Open issues**: 858 · **Commits**: 15877
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 16 | 32 | 47 | 32 | 12 |
-| last60d | 2026-09-29 | 9 | 52 | 65 | 88 | 47 | 56 |
-| 90d | 2026-08-30 | 10 | 79 | 82 | 111 | 69 | 97 |
-| last180d | 2026-06-01 | 17 | 169 | 124 | 189 | 123 | 249 |
-| 360d | 2025-12-03 | 28 | 320 | 205 | 378 | 227 | 507 |
-| last720d | 2024-12-08 | 44 | 697 | 284 | 791 | 432 | 1212 |
+| 30d | 2026-10-30 | 2 | 19 | 28 | 47 | 29 | 13 |
+| last60d | 2026-09-30 | 9 | 56 | 61 | 88 | 46 | 48 |
+| 90d | 2026-08-31 | 10 | 83 | 78 | 111 | 67 | 95 |
+| last180d | 2026-06-02 | 17 | 174 | 120 | 189 | 122 | 247 |
+| 360d | 2025-12-04 | 28 | 326 | 200 | 378 | 226 | 505 |
+| last720d | 2024-12-09 | 44 | 703 | 278 | 792 | 430 | 1220 |
 
 ## Release assets
 
@@ -82,24 +82,6 @@ Lowest-scoring checks:
 | [OBS-Studio-33.0.3-Windows-x64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip) | 61.7 MiB | `native/win/x64` |
 | [OBS-Studio-33.0.3-Windows-x64.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip) | 224.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **229** distros on [repology.org](https://repology.org/project/obs-studio). **19** are ✅ on the latest upstream release, **111** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `33.0.3` | ✅ latest |
-| Debian 14 | `32.2.2` | ⚠️ outdated |
-| Debian 13 | `30.2.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `32.1.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `30.0.2` | ⚠️ outdated |
-| Arch | `33.0.3` | ✅ latest |
-| Fedora rawhide | `32.2.2` | ⚠️ outdated |
-| Nix unstable | `32.2.2` | ⚠️ outdated |
-| Void | `32.2.2` | ⚠️ outdated |
-| Alpine edge | `32.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `33.0.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `obs-studio` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:52:37Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:55:50Z._

@@ -14,13 +14,13 @@ x install obs-studio
 
 ## 代码洞察
 
-合计: **522,599** 行代码（覆盖前 5 种语言、共 **4039** 个文件）。
+合计: **522,653** 行代码（覆盖前 5 种语言、共 **4039** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 171,004 | 27,740 | 36,251 | 654 |
+| C | 171,016 | 27,740 | 36,250 | 654 |
 | Ini | 130,511 | 151 | 245 | 2388 |
-| Cpp | 98,757 | 6,044 | 22,958 | 343 |
+| Cpp | 98,797 | 6,045 | 22,965 | 343 |
 | CHeader | 48,762 | 13,351 | 9,493 | 400 |
 | CppHeader | 12,261 | 2,198 | 3,868 | 254 |
 
@@ -43,27 +43,27 @@ x install obs-studio
 ## 发布
 
 - **最新版本**: `33.0.3` (2026-11-22)
-- **最近提交**: 2026-11-27
+- **最近提交**: 2026-11-28
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 80,175 · **Fork**: 11,392 · **开放 issue**: 5,378 · **贡献者**: 670
+- **Star**: 80,195 · **Fork**: 11,402 · **开放 issue**: 5,378 · **贡献者**: 672
 
 ## 累计统计
 
-- **发布数**: 257 · **已合并 PR**: 5708 · **开放 PR**: 359 · **已关闭 issue**: 4517 · **开放 issue**: 861 · **提交数**: 15868
+- **发布数**: 257 · **已合并 PR**: 5715 · **开放 PR**: 353 · **已关闭 issue**: 4520 · **开放 issue**: 858 · **提交数**: 15877
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 16 | 32 | 47 | 32 | 12 |
-| last60d | 2026-09-29 | 9 | 52 | 65 | 88 | 47 | 56 |
-| 90d | 2026-08-30 | 10 | 79 | 82 | 111 | 69 | 97 |
-| last180d | 2026-06-01 | 17 | 169 | 124 | 189 | 123 | 249 |
-| 360d | 2025-12-03 | 28 | 320 | 205 | 378 | 227 | 507 |
-| last720d | 2024-12-08 | 44 | 697 | 284 | 791 | 432 | 1212 |
+| 30d | 2026-10-30 | 2 | 19 | 28 | 47 | 29 | 13 |
+| last60d | 2026-09-30 | 9 | 56 | 61 | 88 | 46 | 48 |
+| 90d | 2026-08-31 | 10 | 83 | 78 | 111 | 67 | 95 |
+| last180d | 2026-06-02 | 17 | 174 | 120 | 189 | 122 | 247 |
+| 360d | 2025-12-04 | 28 | 326 | 200 | 378 | 226 | 505 |
+| last720d | 2024-12-09 | 44 | 703 | 278 | 792 | 430 | 1220 |
 
 ## Release 资产
 
@@ -82,24 +82,6 @@ x install obs-studio
 | [OBS-Studio-33.0.3-Windows-x64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip) | 61.7 MiB | `native/win/x64` |
 | [OBS-Studio-33.0.3-Windows-x64.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip) | 224.9 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/obs-studio) 上共有 **229** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**111** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `33.0.3` | ✅ latest |
-| Debian 14 | `32.2.2` | ⚠️ outdated |
-| Debian 13 | `30.2.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `32.1.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `30.0.2` | ⚠️ outdated |
-| Arch | `33.0.3` | ✅ latest |
-| Fedora rawhide | `32.2.2` | ⚠️ outdated |
-| Nix unstable | `32.2.2` | ⚠️ outdated |
-| Void | `32.2.2` | ⚠️ outdated |
-| Alpine edge | `32.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `33.0.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 obs-studio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `obs-studio` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +91,4 @@ obs-studio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:52:38Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:55:51Z._
