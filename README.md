@@ -14,13 +14,13 @@ x install obs-studio
 
 ## Code insight
 
-Total: **522,653** lines of code across **4039** files in the top 5 languages.
+Total: **522,656** lines of code across **4039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 171,016 | 27,740 | 36,250 | 654 |
 | Ini | 130,511 | 151 | 245 | 2388 |
-| Cpp | 98,797 | 6,045 | 22,965 | 343 |
+| Cpp | 98,800 | 6,045 | 22,965 | 343 |
 | CHeader | 48,762 | 13,351 | 9,493 | 400 |
 | CppHeader | 12,261 | 2,198 | 3,868 | 254 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `33.0.3` (2026-11-22)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-02
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 80,379 · **Forks**: 11,431 · **Open issues**: 5,382 · **Contributors**: 672
+- **Stars**: 80,438 · **Forks**: 11,442 · **Open issues**: 5,387 · **Contributors**: 672
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 5715 · **Open PRs**: 357 · **Closed issues**: 4520 · **Open issues**: 862 · **Commits**: 15877
+- **Releases**: 257 · **Merged PRs**: 5717 · **Open PRs**: 358 · **Closed issues**: 4524 · **Open issues**: 863 · **Commits**: 15878
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 18 | 31 | 41 | 30 | 13 |
-| last60d | 2026-10-02 | 8 | 47 | 62 | 84 | 49 | 48 |
-| 90d | 2026-09-02 | 10 | 80 | 82 | 110 | 69 | 95 |
-| last180d | 2026-06-04 | 17 | 171 | 124 | 189 | 125 | 247 |
-| 360d | 2025-12-06 | 27 | 324 | 202 | 375 | 229 | 505 |
-| last720d | 2024-12-11 | 44 | 699 | 282 | 787 | 433 | 1215 |
+| 30d | 2026-11-03 | 2 | 18 | 32 | 41 | 32 | 14 |
+| last60d | 2026-10-04 | 7 | 48 | 63 | 87 | 50 | 49 |
+| 90d | 2026-09-04 | 10 | 78 | 82 | 110 | 69 | 96 |
+| last180d | 2026-06-06 | 17 | 171 | 123 | 189 | 127 | 248 |
+| 360d | 2025-12-08 | 27 | 324 | 202 | 372 | 229 | 506 |
+| last720d | 2024-12-13 | 44 | 698 | 283 | 789 | 434 | 1216 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:46:01Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:36:07Z._
