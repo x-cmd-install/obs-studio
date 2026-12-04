@@ -14,7 +14,7 @@ x install obs-studio
 
 ## Code insight
 
-Total: **522,656** lines of code across **4039** files in the top 5 languages.
+Total: **522,657** lines of code across **4039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `33.0.3` (2026-11-22)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 80,438 · **Forks**: 11,442 · **Open issues**: 5,387 · **Contributors**: 672
+- **Stars**: 80,475 · **Forks**: 11,455 · **Open issues**: 5,387 · **Contributors**: 671
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 5717 · **Open PRs**: 358 · **Closed issues**: 4524 · **Open issues**: 863 · **Commits**: 15878
+- **Releases**: 257 · **Merged PRs**: 5718 · **Open PRs**: 361 · **Closed issues**: 4524 · **Open issues**: 863 · **Commits**: 15879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 18 | 32 | 41 | 32 | 14 |
-| last60d | 2026-10-04 | 7 | 48 | 63 | 87 | 50 | 49 |
-| 90d | 2026-09-04 | 10 | 78 | 82 | 110 | 69 | 96 |
-| last180d | 2026-06-06 | 17 | 171 | 123 | 189 | 127 | 248 |
-| 360d | 2025-12-08 | 27 | 324 | 202 | 372 | 229 | 506 |
-| last720d | 2024-12-13 | 44 | 698 | 283 | 789 | 434 | 1216 |
+| 30d | 2026-11-04 | 2 | 18 | 34 | 37 | 30 | 15 |
+| last60d | 2026-10-05 | 7 | 49 | 65 | 85 | 51 | 50 |
+| 90d | 2026-09-05 | 10 | 79 | 85 | 109 | 68 | 97 |
+| last180d | 2026-06-07 | 17 | 172 | 126 | 187 | 127 | 248 |
+| 360d | 2025-12-09 | 27 | 323 | 205 | 369 | 229 | 501 |
+| last720d | 2024-12-14 | 44 | 697 | 286 | 789 | 434 | 1217 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:36:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:26:50Z._
