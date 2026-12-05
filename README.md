@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `33.0.3` (2026-11-22)
+- **Latest**: `33.1.0-beta1` (2026-11-22)
 - **Last commit**: 2026-12-03
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 80,475 · **Forks**: 11,455 · **Open issues**: 5,387 · **Contributors**: 671
+- **Stars**: 80,525 · **Forks**: 11,471 · **Open issues**: 5,389 · **Contributors**: 671
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 5718 · **Open PRs**: 361 · **Closed issues**: 4524 · **Open issues**: 863 · **Commits**: 15879
+- **Releases**: 258 · **Merged PRs**: 5718 · **Open PRs**: 362 · **Closed issues**: 4525 · **Open issues**: 864 · **Commits**: 15879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 18 | 34 | 37 | 30 | 15 |
-| last60d | 2026-10-05 | 7 | 49 | 65 | 85 | 51 | 50 |
-| 90d | 2026-09-05 | 10 | 79 | 85 | 109 | 68 | 97 |
-| last180d | 2026-06-07 | 17 | 172 | 126 | 187 | 127 | 248 |
-| 360d | 2025-12-09 | 27 | 323 | 205 | 369 | 229 | 501 |
-| last720d | 2024-12-14 | 44 | 697 | 286 | 789 | 434 | 1217 |
+| 30d | 2026-11-05 | 3 | 16 | 34 | 35 | 28 | 15 |
+| last60d | 2026-10-06 | 8 | 49 | 66 | 85 | 51 | 50 |
+| 90d | 2026-09-06 | 11 | 79 | 85 | 110 | 69 | 97 |
+| last180d | 2026-06-08 | 18 | 170 | 127 | 187 | 128 | 248 |
+| 360d | 2025-12-10 | 28 | 323 | 206 | 367 | 230 | 501 |
+| last720d | 2024-12-15 | 45 | 697 | 287 | 788 | 433 | 1217 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:26:50Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:16:06Z._
