@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 39300540,
       "digest": "sha256:df085a33a9fbc20a66ef15896d06bdd8dcbc3104a241f1646041cfb60882d1d9",
-      "download_count": 1375,
+      "download_count": 1504,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:21Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple-dSYMs.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 209590030,
       "digest": "sha256:92212873b6f84c54285203cac3f846590ac00dfad76b312cf266100ff5edf0c8",
-      "download_count": 26477,
+      "download_count": 29221,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:31Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 39998308,
       "digest": "sha256:058fecb411607520a3ae0e7c25fd26d593ad2f687e34f17c7da8b24abae12e69",
-      "download_count": 928,
+      "download_count": 982,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:21Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel-dSYMs.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 221815078,
       "digest": "sha256:45269723d1265563524cb3d635fe090a0b0e1104e3a2eb02ee5355bd16742903",
-      "download_count": 7986,
+      "download_count": 9191,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:31Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16727001,
       "digest": "sha256:784879e4ce0c5cc69a34bb6ae0ed7f0a7c5fad59950ba04c3b43614f1df41a0c",
-      "download_count": 2938,
+      "download_count": 3292,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:19Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Sources.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 382256580,
       "digest": "sha256:ec40979911d648826acd5ee1beb26db143b63516a65ed18bf063c437e2d96f5e",
-      "download_count": 1272,
+      "download_count": 1338,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:36Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64-dbsym.ddeb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 159285850,
       "digest": "sha256:5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
-      "download_count": 2402,
+      "download_count": 2758,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:28Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 59936488,
       "digest": "sha256:899aa95a4bab116e50fe260435cec3dc630db84a7d42289e705fa9e355e5b5f6",
-      "download_count": 1005,
+      "download_count": 1101,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:23Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64-PDBs.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 210119591,
       "digest": "sha256:be4796536a182f2c04c719b6edd7aa704ea4c083d5e511913d380ccfea00facf",
-      "download_count": 2554,
+      "download_count": 2860,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:31Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 193809816,
       "digest": "sha256:700be33c01468c2a1e43820bbcc49ba914f570f0f82250022bb680fba43b2a67",
-      "download_count": 362119,
+      "download_count": 403841,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:29Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 64725662,
       "digest": "sha256:2c1a97efd63c78f5e1b7313bd4700d64242d4a06473945952c2429ebe5136463",
-      "download_count": 558,
+      "download_count": 626,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:23Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 235774237,
       "digest": "sha256:18a68c325adbda6f6082d5281021a8d1e35a6432842800618e8690b71925c107",
-      "download_count": 28301,
+      "download_count": 32256,
       "created_at": "2026-11-22T01:53:18Z",
       "updated_at": "2026-11-22T01:53:32Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip"
