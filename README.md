@@ -14,13 +14,13 @@ x install obs-studio
 
 ## Code insight
 
-Total: **522,819** lines of code across **4039** files in the top 5 languages.
+Total: **522,816** lines of code across **4039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 171,020 | 27,740 | 36,252 | 654 |
 | Ini | 130,511 | 151 | 245 | 2388 |
-| Cpp | 98,823 | 6,045 | 22,972 | 343 |
+| Cpp | 98,825 | 6,045 | 22,972 | 343 |
 | CHeader | 48,762 | 13,351 | 9,493 | 400 |
 | CppHeader | 12,261 | 2,198 | 3,868 | 254 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 80,748 · **Forks**: 11,553 · **Open issues**: 5,398 · **Contributors**: 672
+- **Stars**: 80,795 · **Forks**: 11,560 · **Open issues**: 5,399 · **Contributors**: 673
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 5723 · **Open PRs**: 364 · **Closed issues**: 4531 · **Open issues**: 867 · **Commits**: 15885
+- **Releases**: 258 · **Merged PRs**: 5725 · **Open PRs**: 364 · **Closed issues**: 4531 · **Open issues**: 868 · **Commits**: 15887
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 14 | 34 | 31 | 29 | 10 |
-| last60d | 2026-10-11 | 7 | 46 | 65 | 84 | 53 | 43 |
-| 90d | 2026-09-11 | 11 | 81 | 85 | 112 | 71 | 96 |
-| last180d | 2026-06-13 | 18 | 164 | 127 | 190 | 127 | 231 |
-| 360d | 2025-12-15 | 27 | 325 | 207 | 368 | 229 | 499 |
-| last720d | 2024-12-20 | 45 | 700 | 289 | 787 | 431 | 1221 |
+| 30d | 2026-11-11 | 3 | 12 | 36 | 30 | 30 | 10 |
+| last60d | 2026-10-12 | 7 | 46 | 65 | 81 | 54 | 43 |
+| 90d | 2026-09-12 | 11 | 82 | 86 | 111 | 70 | 97 |
+| last180d | 2026-06-14 | 18 | 165 | 128 | 190 | 127 | 232 |
+| 360d | 2025-12-16 | 27 | 324 | 208 | 368 | 230 | 500 |
+| last720d | 2024-12-21 | 45 | 702 | 289 | 785 | 431 | 1222 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:07:33Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:19:57Z._
