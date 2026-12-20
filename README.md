@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 81,200 · **Forks**: 11,627 · **Open issues**: 5,412 · **Contributors**: 676
+- **Stars**: 81,285 · **Forks**: 11,640 · **Open issues**: 5,413 · **Contributors**: 676
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 5749 · **Open PRs**: 346 · **Closed issues**: 4542 · **Open issues**: 870 · **Commits**: 15919
+- **Releases**: 258 · **Merged PRs**: 5749 · **Open PRs**: 347 · **Closed issues**: 4543 · **Open issues**: 870 · **Commits**: 15919
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 15 | 27 | 31 | 26 | 15 |
-| last60d | 2026-10-20 | 6 | 45 | 52 | 83 | 57 | 44 |
-| 90d | 2026-09-20 | 11 | 89 | 79 | 116 | 71 | 107 |
-| last180d | 2026-06-22 | 18 | 170 | 119 | 193 | 129 | 228 |
-| 360d | 2025-12-24 | 27 | 339 | 194 | 369 | 224 | 527 |
-| last720d | 2024-12-29 | 45 | 721 | 274 | 782 | 430 | 1254 |
+| 30d | 2026-11-20 | 3 | 15 | 28 | 32 | 25 | 10 |
+| last60d | 2026-10-21 | 5 | 45 | 53 | 83 | 57 | 38 |
+| 90d | 2026-09-21 | 11 | 89 | 80 | 117 | 70 | 91 |
+| last180d | 2026-06-23 | 17 | 168 | 119 | 193 | 128 | 217 |
+| 360d | 2025-12-25 | 27 | 339 | 195 | 370 | 224 | 517 |
+| last720d | 2024-12-30 | 45 | 720 | 275 | 782 | 430 | 1254 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:58Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:03:17Z._
