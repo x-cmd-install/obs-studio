@@ -14,14 +14,14 @@ x install obs-studio
 
 ## 代码洞察
 
-合计: **523,649** 行代码（覆盖前 5 种语言、共 **4047** 个文件）。
+合计: **523,740** 行代码（覆盖前 5 种语言、共 **4049** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 171,117 | 27,743 | 36,265 | 654 |
+| C | 171,191 | 27,761 | 36,287 | 655 |
 | Ini | 130,515 | 151 | 245 | 2388 |
 | Cpp | 99,332 | 6,149 | 23,105 | 347 |
-| CHeader | 48,763 | 13,351 | 9,494 | 400 |
+| CHeader | 48,778 | 13,379 | 9,502 | 401 |
 | CppHeader | 12,406 | 2,269 | 3,929 | 258 |
 
 ## OpenSSF Scorecard 评分
@@ -42,45 +42,45 @@ x install obs-studio
 
 ## 发布
 
-- **最新版本**: `33.1.0-beta1` (2026-11-22)
-- **最近提交**: 2026-12-23
+- **最新版本**: `33.1.0` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 81,933 · **Fork**: 11,754 · **开放 issue**: 5,425 · **贡献者**: 677
+- **Star**: 81,965 · **Fork**: 11,762 · **开放 issue**: 5,425 · **贡献者**: 677
 
 ## 累计统计
 
-- **发布数**: 258 · **已合并 PR**: 5754 · **开放 PR**: 354 · **已关闭 issue**: 4553 · **开放 issue**: 872 · **提交数**: 15923
+- **发布数**: 259 · **已合并 PR**: 5756 · **开放 PR**: 352 · **已关闭 issue**: 4555 · **开放 issue**: 870 · **提交数**: 15925
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 9 | 36 | 24 | 24 | 4 |
-| last60d | 2026-10-30 | 3 | 36 | 56 | 73 | 52 | 31 |
-| 90d | 2026-09-30 | 10 | 76 | 86 | 114 | 69 | 67 |
-| last180d | 2026-07-02 | 17 | 159 | 127 | 196 | 130 | 203 |
-| 360d | 2026-01-03 | 27 | 338 | 201 | 370 | 225 | 515 |
-| last720d | 2025-01-08 | 45 | 721 | 282 | 781 | 427 | 1257 |
+| 30d | 2026-11-30 | 2 | 9 | 33 | 25 | 22 | 5 |
+| last60d | 2026-10-31 | 4 | 37 | 54 | 72 | 50 | 33 |
+| 90d | 2026-10-01 | 11 | 71 | 83 | 114 | 66 | 69 |
+| last180d | 2026-07-03 | 18 | 160 | 123 | 197 | 128 | 205 |
+| 360d | 2026-01-04 | 28 | 340 | 198 | 371 | 222 | 517 |
+| last720d | 2025-01-09 | 46 | 723 | 280 | 781 | 424 | 1221 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [OBS-Studio-33.0.3-macOS-Apple-dSYMs.tar.xz](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple-dSYMs.tar.xz) | 37.5 MiB | `native/darwin/x64` |
-| [OBS-Studio-33.0.3-macOS-Apple.dmg](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg) | 199.9 MiB | `native/darwin/x64` |
-| [OBS-Studio-33.0.3-macOS-Intel-dSYMs.tar.xz](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel-dSYMs.tar.xz) | 38.1 MiB | `native/darwin/x64` |
-| [OBS-Studio-33.0.3-macOS-Intel.dmg](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg) | 211.5 MiB | `native/darwin/x64` |
-| [OBS-Studio-33.0.3-Sources.tar.gz](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Sources.tar.gz) | 16.0 MiB | `native/unknown` |
-| [OBS-Studio-33.0.3-Ubuntu-26.04-x86_64-dbsym.ddeb](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64-dbsym.ddeb) | 364.5 MiB | `other` |
-| [OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb) | 151.9 MiB | `other` |
-| [OBS-Studio-33.0.3-Windows-arm64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64-PDBs.zip) | 57.2 MiB | `native/win/arm64` |
-| [OBS-Studio-33.0.3-Windows-arm64.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip) | 200.4 MiB | `native/win/arm64` |
-| [OBS-Studio-33.0.3-Windows-x64-Installer.exe](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe) | 184.8 MiB | `native/win/x64` |
-| [OBS-Studio-33.0.3-Windows-x64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip) | 61.7 MiB | `native/win/x64` |
-| [OBS-Studio-33.0.3-Windows-x64.zip](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip) | 224.9 MiB | `native/win/x64` |
+| [OBS-Studio-33.1.0-macOS-Apple-dSYMs.tar.xz](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple-dSYMs.tar.xz) | 38.4 MiB | `native/darwin/x64` |
+| [OBS-Studio-33.1.0-macOS-Apple.dmg](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg) | 200.0 MiB | `native/darwin/x64` |
+| [OBS-Studio-33.1.0-macOS-Intel-dSYMs.tar.xz](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel-dSYMs.tar.xz) | 39.1 MiB | `native/darwin/x64` |
+| [OBS-Studio-33.1.0-macOS-Intel.dmg](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel.dmg) | 211.7 MiB | `native/darwin/x64` |
+| [OBS-Studio-33.1.0-Sources.tar.gz](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Sources.tar.gz) | 16.0 MiB | `native/unknown` |
+| [OBS-Studio-33.1.0-Ubuntu-26.04-x86_64-dbsym.ddeb](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Ubuntu-26.04-x86_64-dbsym.ddeb) | 368.4 MiB | `other` |
+| [OBS-Studio-33.1.0-Ubuntu-26.04-x86_64.deb](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Ubuntu-26.04-x86_64.deb) | 152.2 MiB | `other` |
+| [OBS-Studio-33.1.0-Windows-arm64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64-PDBs.zip) | 58.6 MiB | `native/win/arm64` |
+| [OBS-Studio-33.1.0-Windows-arm64.zip](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64.zip) | 200.6 MiB | `native/win/arm64` |
+| [OBS-Studio-33.1.0-Windows-x64-Installer.exe](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe) | 185.2 MiB | `native/win/x64` |
+| [OBS-Studio-33.1.0-Windows-x64-PDBs.zip](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-PDBs.zip) | 65.3 MiB | `native/win/x64` |
+| [OBS-Studio-33.1.0-Windows-x64.zip](https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip) | 225.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ obs-studio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:46:48Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:41:34Z._
