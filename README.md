@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `33.1.0` (2026-12-29)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 82,044 · **Forks**: 11,778 · **Open issues**: 5,428 · **Contributors**: 677
+- **Stars**: 82,087 · **Forks**: 11,790 · **Open issues**: 5,429 · **Contributors**: 677
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 5756 · **Open PRs**: 354 · **Closed issues**: 4557 · **Open issues**: 871 · **Commits**: 15925
+- **Releases**: 259 · **Merged PRs**: 5757 · **Open PRs**: 359 · **Closed issues**: 4558 · **Open issues**: 871 · **Commits**: 15926
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 8 | 35 | 27 | 21 | 5 |
-| last60d | 2026-11-01 | 4 | 36 | 56 | 69 | 50 | 33 |
-| 90d | 2026-10-02 | 10 | 68 | 84 | 114 | 67 | 69 |
-| last180d | 2026-07-04 | 17 | 159 | 125 | 199 | 129 | 205 |
-| 360d | 2026-01-05 | 28 | 340 | 200 | 372 | 222 | 517 |
-| last720d | 2025-01-10 | 46 | 723 | 282 | 782 | 425 | 1221 |
+| 30d | 2026-12-02 | 2 | 8 | 38 | 24 | 20 | 6 |
+| last60d | 2026-11-02 | 4 | 36 | 61 | 69 | 50 | 34 |
+| 90d | 2026-10-03 | 9 | 68 | 89 | 115 | 66 | 70 |
+| last180d | 2026-07-05 | 17 | 160 | 130 | 199 | 129 | 206 |
+| 360d | 2026-01-06 | 28 | 341 | 204 | 373 | 222 | 518 |
+| last720d | 2025-01-11 | 46 | 724 | 287 | 783 | 425 | 1222 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obs-studio lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:46:01Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:53:02Z._
