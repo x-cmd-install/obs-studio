@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 40309560,
       "digest": "sha256:a6cda1ca1f60c948f465af83d04237362d2737175d56730fb9d5300134c6acc9",
-      "download_count": 325,
+      "download_count": 414,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:02Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple-dSYMs.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 209749838,
       "digest": "sha256:c881f919b9f5e44f5021828828f519ee7d08f4a1b3bf86a42c5495f306aa33a2",
-      "download_count": 9594,
+      "download_count": 11587,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:23Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 41008352,
       "digest": "sha256:3ef1b4b5a2866b0730cb8403b0dfe99f9da3be8718faba76e13b185855c2306e",
-      "download_count": 212,
+      "download_count": 260,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:01Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel-dSYMs.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 221952406,
       "digest": "sha256:44f0ffbff2dab3c8f77360498943d6fcb7c608a9f501298dc10e55727794dfa3",
-      "download_count": 1790,
+      "download_count": 2312,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:10Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16801555,
       "digest": "sha256:857a7b297dc812718f0116cb07329e6fead64ad0a06114f2265626cf2660fa5b",
-      "download_count": 597,
+      "download_count": 787,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:11Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Sources.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 386312962,
       "digest": "sha256:7479c301b6cb16859453e53457b504383fa6c89695c94032bdb99ab96d3ba5d9",
-      "download_count": 220,
+      "download_count": 267,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:11:33Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Ubuntu-26.04-x86_64-dbsym.ddeb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 159574206,
       "digest": "sha256:39f6de18a2729d8b38f4a61ca764091aadeb482b75d23c8b7922bc949e6f7b7a",
-      "download_count": 818,
+      "download_count": 1069,
       "created_at": "2026-12-29T23:08:59Z",
       "updated_at": "2026-12-29T23:09:18Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Ubuntu-26.04-x86_64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 61437892,
       "digest": "sha256:26e439e5a27396bf21cb6b68d2b6e0728628c0f836a925656c2ef689ef5e7db0",
-      "download_count": 384,
+      "download_count": 445,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:02Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64-PDBs.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 210385929,
       "digest": "sha256:3a026c3446782092f916feedebadbe3304a9615a66f178c57e818085e6854b09",
-      "download_count": 644,
+      "download_count": 867,
       "created_at": "2026-12-29T23:08:59Z",
       "updated_at": "2026-12-29T23:09:09Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 194166512,
       "digest": "sha256:dd4ad6c5de5ed5ed0883d96b7eb537dae3184b99e873c8d705895b7530d1171d",
-      "download_count": 85733,
+      "download_count": 110610,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:09Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 68511944,
       "digest": "sha256:3b6b5e29ea552460b12f6db05077b58ea92d1d6700dc71d90d0b0c1cb58cefdf",
-      "download_count": 217,
+      "download_count": 252,
       "created_at": "2026-12-29T23:08:58Z",
       "updated_at": "2026-12-29T23:09:14Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-PDBs.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 236405068,
       "digest": "sha256:1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824",
-      "download_count": 8412,
+      "download_count": 11057,
       "created_at": "2026-12-29T23:08:59Z",
       "updated_at": "2026-12-29T23:09:10Z",
       "browser_download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64.zip"
@@ -474,14 +474,14 @@
   "body": "33.1 New Features\r\n-----------------\r\n\r\n* Added support for VST3 filters on audio sources [pkv] ([#12752](https://github.com/obsproject/obs-studio/pull/12752))\r\n* Added support for ASIO devices on Windows [pkv] ([#12733](https://github.com/obsproject/obs-studio/pull/12733))\r\n  * Added a new ASIO Input source\r\n  * Added an ASIO Output entry to the Tools menu\r\n* Added a minimum version requirement for certain plugins [Warchamp7] ([#14249](https://github.com/obsproject/obs-studio/pull/14249))\r\n  * In an effort to improve stability and reduce crashes, certain third-party plugins will fail to load if they are too old.\r\n\r\n\r\n\r\n33.1 Changes\r\n------------\r\n* Reverted the change to Decklink audio output in 33.0.2 ([#14342](https://github.com/obsproject/obs-studio/pull/14342))\r\n  * While this did appear to resolve audio issues for some users, it was causing audio desync issues for others. We’re restoring the old behaviour as we cannot definitively say which is worse between the issue itself or the number of users affected.\r\n\r\n\r\n### Checksums\r\n    OBS-Studio-33.1.0-Sources.tar.gz: 857a7b297dc812718f0116cb07329e6fead64ad0a06114f2265626cf2660fa5b\r\n    OBS-Studio-33.1.0-Ubuntu-26.04-x86_64-dbsym.ddeb: 7479c301b6cb16859453e53457b504383fa6c89695c94032bdb99ab96d3ba5d9\r\n    OBS-Studio-33.1.0-Ubuntu-26.04-x86_64.deb: 39f6de18a2729d8b38f4a61ca764091aadeb482b75d23c8b7922bc949e6f7b7a\r\n    OBS-Studio-33.1.0-Windows-arm64-PDBs.zip: 26e439e5a27396bf21cb6b68d2b6e0728628c0f836a925656c2ef689ef5e7db0\r\n    OBS-Studio-33.1.0-Windows-arm64.zip: 3a026c3446782092f916feedebadbe3304a9615a66f178c57e818085e6854b09\r\n    OBS-Studio-33.1.0-Windows-x64-Installer.exe: dd4ad6c5de5ed5ed0883d96b7eb537dae3184b99e873c8d705895b7530d1171d\r\n    OBS-Studio-33.1.0-Windows-x64-PDBs.zip: 3b6b5e29ea552460b12f6db05077b58ea92d1d6700dc71d90d0b0c1cb58cefdf\r\n    OBS-Studio-33.1.0-Windows-x64.zip: 1b2d33a68e3177683ea16e317952d6174628b396e4470c2ecbec28ba7bd87824\r\n    OBS-Studio-33.1.0-macOS-Apple-dSYMs.tar.xz: a6cda1ca1f60c948f465af83d04237362d2737175d56730fb9d5300134c6acc9\r\n    OBS-Studio-33.1.0-macOS-Apple.dmg: c881f919b9f5e44f5021828828f519ee7d08f4a1b3bf86a42c5495f306aa33a2\r\n    OBS-Studio-33.1.0-macOS-Intel-dSYMs.tar.xz: 3ef1b4b5a2866b0730cb8403b0dfe99f9da3be8718faba76e13b185855c2306e\r\n    OBS-Studio-33.1.0-macOS-Intel.dmg: 44f0ffbff2dab3c8f77360498943d6fcb7c608a9f501298dc10e55727794dfa3\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/obsproject/obs-studio/releases/503153016/reactions",
-    "total_count": 69,
-    "+1": 22,
+    "total_count": 78,
+    "+1": 25,
     "-1": 0,
-    "laugh": 6,
-    "hooray": 10,
+    "laugh": 7,
+    "hooray": 11,
     "confused": 0,
-    "heart": 17,
-    "rocket": 9,
-    "eyes": 5
+    "heart": 18,
+    "rocket": 11,
+    "eyes": 6
   }
 }
